@@ -20,7 +20,7 @@ jobs:
         
     # 5. Install pytest
     - name: Install dependencies
-      run: pip install pytest
+      run: pip install pytest scikit-learn numpy
         
     # 6. Run the test!
     - name: Run Pytest

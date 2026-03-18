@@ -1,8 +1,6 @@
-def calculate_math(x: int, y: int) -> int:  # terrible spacing
+def calculate_math(x, y: int) -> int:
     answer = x + y
     return answer
 
 
-print(
-    calculate_math(5, 10)
-)  # Mypy should scream at this: you can't add an integer to a string!
+print(calculate_math(5, 10))
